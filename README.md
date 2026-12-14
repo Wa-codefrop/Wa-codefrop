@@ -8,9 +8,9 @@ I am interested in junior software and ML opportunities, as well as research in 
 
 | Project | What it does | Main technologies |
 | --- | --- | --- |
-| [CompetencyPrep AI](https://github.com/Wa-codefrop/Full-stack-AI-powered-website) | Study roadmaps, curriculum browsing, and learning memory maps. Later modules are on development branches. | TypeScript, React, Express, Firebase |
-| [SEO Data Leakage Analysis](https://github.com/Wa-codefrop/-Machine-Learning-Data-Leakage-Analysis-Category) | Compares restricted inputs with a deliberately leaked target source, with regression tests and a separate synthetic-results dashboard. | Python, pandas, scikit-learn, FastAPI, React |
-| [Wellbeing Conversation Assistant](https://github.com/Wa-codefrop/Privacy-Preserving-Personalized-Mental-Health-Chatbot-) | Local conversation history, optional document retrieval, and optional OpenAI responses. Federated learning and differential privacy remain planned. | Python, FastAPI, React, SQLite, Chroma |
+| [CompetencyPrep AI](https://github.com/Wa-codefrop/competencyprep-ai) | Study roadmaps, curriculum browsing, and learning memory maps. Later modules are on development branches. | TypeScript, React, Express, Firebase |
+| [SEO Data Leakage Analysis](https://github.com/Wa-codefrop/seo-data-leakage-analysis) | Compares restricted inputs with a deliberately leaked target source, with regression tests and a separate synthetic-results dashboard. | Python, pandas, scikit-learn, FastAPI, React |
+| [Wellbeing Conversation Assistant](https://github.com/Wa-codefrop/wellbeing-conversation-assistant) | Local conversation history, optional document retrieval, and optional OpenAI responses. Federated learning and differential privacy remain planned. | Python, FastAPI, React, SQLite, Chroma |
 
 ## Experience
 
